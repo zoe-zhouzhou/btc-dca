@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-08T00:07Z",
+  "updated_at": "2026-12-08T11:26Z",
   "mvrv_ratio": {
-    "value": 0.8952,
-    "normalized_score": 7,
+    "value": 0.9231,
+    "normalized_score": 8,
     "updated_at": "2026-12-08"
   },
   "puell_multiple": {
-    "value": 0.6195,
-    "normalized_score": 28,
+    "value": 0.5804,
+    "normalized_score": 25,
     "updated_at": "2026-12-08"
   },
   "adr_act": {
-    "ratio": 1.11,
-    "normalized_score": 58,
+    "ratio": 1.144,
+    "normalized_score": 60,
     "updated_at": "2026-12-08"
   },
   "exchange_reserves": {
-    "btc_amount": 2776122.03883163,
-    "normalized_score": 30,
+    "btc_amount": 2766400.43841715,
+    "normalized_score": 31,
     "updated_at": "2026-12-08"
   },
   "fgi": {
@@ -27,10 +27,10 @@
     "updated_at": "2026-12-08"
   },
   "funding_rate": {
-    "value": 0.000786,
+    "value": 0.000373,
     "trend": "neutral",
     "stale": false,
-    "normalized_score": 51,
+    "normalized_score": 50,
     "updated_at": "2026-12-08"
   },
   "halving_cycle": {
