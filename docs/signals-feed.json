@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-10T10:55Z",
+  "updated_at": "2026-12-11T03:58Z",
   "mvrv_ratio": {
-    "value": 0.9819,
-    "normalized_score": 10,
-    "updated_at": "2026-12-10"
+    "value": 0.9162,
+    "normalized_score": 8,
+    "updated_at": "2026-12-11"
   },
   "puell_multiple": {
-    "value": 0.6302,
-    "normalized_score": 29,
-    "updated_at": "2026-12-10"
+    "value": 0.6153,
+    "normalized_score": 28,
+    "updated_at": "2026-12-11"
   },
   "adr_act": {
-    "ratio": 1.004,
-    "normalized_score": 50,
-    "updated_at": "2026-12-10"
+    "ratio": 1.035,
+    "normalized_score": 52,
+    "updated_at": "2026-12-11"
   },
   "exchange_reserves": {
-    "btc_amount": 2749498.27702541,
-    "normalized_score": 32,
-    "updated_at": "2026-12-10"
+    "btc_amount": 2565011.48024824,
+    "normalized_score": 45,
+    "updated_at": "2026-12-11"
   },
   "fgi": {
     "value": 5,
     "label": "Extreme Fear",
     "normalized_score": 5,
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-11"
   },
   "funding_rate": {
-    "value": 0.001564,
+    "value": 0.007333,
     "trend": "neutral",
     "stale": false,
-    "normalized_score": 52,
-    "updated_at": "2026-12-10"
+    "normalized_score": 57,
+    "updated_at": "2026-12-11"
   },
   "halving_cycle": {
     "months_since_halving": 32,
     "normalized_score": 13,
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-11"
   },
   "ma_200d": {
-    "multiplier": 0.718,
-    "ma_value": 70269,
-    "normalized_score": 9,
-    "updated_at": "2026-12-10"
+    "multiplier": 0.67,
+    "ma_value": 70119,
+    "normalized_score": 6,
+    "updated_at": "2026-12-11"
   },
-  "current_price": 50439.5553206078,
-  "cycle_score": 21,
+  "current_price": 47010.3560088428,
+  "cycle_score": 22,
   "degraded": false,
   "degraded_reason": null,
   "undervalued_since": "2026-10-07"
