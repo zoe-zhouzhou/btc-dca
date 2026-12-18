@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:18Z",
+  "updated_at": "2026-12-18T23:58Z",
   "mvrv_ratio": {
     "value": 0.9013,
     "normalized_score": 7,
@@ -27,10 +27,10 @@
     "updated_at": "2026-12-18"
   },
   "funding_rate": {
-    "value": 0.005342,
+    "value": 0.005676,
     "trend": "neutral",
     "stale": false,
-    "normalized_score": 55,
+    "normalized_score": 56,
     "updated_at": "2026-12-18"
   },
   "halving_cycle": {
@@ -45,7 +45,7 @@
     "updated_at": "2026-12-18"
   },
   "current_price": 44877.3135677966,
-  "cycle_score": 23,
+  "cycle_score": 24,
   "degraded": false,
   "degraded_reason": null,
   "undervalued_since": "2026-10-07"
