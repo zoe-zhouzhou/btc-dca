@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:17Z",
+  "updated_at": "2026-12-25T20:58Z",
   "mvrv_ratio": {
     "value": 0.9953,
     "normalized_score": 11,
@@ -27,7 +27,7 @@
     "updated_at": "2026-12-25"
   },
   "funding_rate": {
-    "value": 0.002338,
+    "value": 0.002494,
     "trend": "neutral",
     "stale": false,
     "normalized_score": 52,
