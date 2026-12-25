@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-25T00:57Z",
+  "updated_at": "2026-12-25T07:16Z",
   "mvrv_ratio": {
-    "value": 0.9505,
-    "normalized_score": 9,
+    "value": 0.9953,
+    "normalized_score": 11,
     "updated_at": "2026-12-25"
   },
   "puell_multiple": {
-    "value": 0.5331,
-    "normalized_score": 22,
+    "value": 0.5976,
+    "normalized_score": 27,
     "updated_at": "2026-12-25"
   },
   "adr_act": {
-    "ratio": 0.967,
-    "normalized_score": 48,
+    "ratio": 0.982,
+    "normalized_score": 49,
     "updated_at": "2026-12-25"
   },
   "exchange_reserves": {
-    "btc_amount": 2375492.99469887,
-    "normalized_score": 59,
+    "btc_amount": 2393156.53180313,
+    "normalized_score": 58,
     "updated_at": "2026-12-25"
   },
   "fgi": {
@@ -27,10 +27,10 @@
     "updated_at": "2026-12-25"
   },
   "funding_rate": {
-    "value": 0.002731,
+    "value": -0.001389,
     "trend": "neutral",
     "stale": false,
-    "normalized_score": 53,
+    "normalized_score": 49,
     "updated_at": "2026-12-25"
   },
   "halving_cycle": {
@@ -45,7 +45,7 @@
     "updated_at": "2026-12-25"
   },
   "current_price": 49214.5973543834,
-  "cycle_score": 24,
+  "cycle_score": 25,
   "degraded": false,
   "degraded_reason": null,
   "undervalued_since": "2026-10-07"
